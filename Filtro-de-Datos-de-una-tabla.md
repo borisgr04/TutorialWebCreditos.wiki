@@ -5,26 +5,26 @@ En este ejemplo se buscará por Nombre y por Teléfono.
 NgNetCore/ClientApp/src/app/clientes/consulta/cliente-consulta.component.htmlNgNetCore/ClientApp/src/app/clientes/consulta/cliente-consulta.component.tspreviewOn Github
 
 
-`<table class="table table-striped" *ngIf='clientes && clientes.length'>
-  <thead>
-    <tr>
-      <th scope="col">#</th>
-      <th scope="col">identificación</th>
-      <th scope="col">Nombre </th>
-      <th scope="col">Email</th>
-      <th scope="col">Teléfono</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr *ngFor="let cliente of filteredClients; index as i" (click)="seleccionar(cliente)">
-      <th scope="row">{{ i + 1 }}</th>
-      <td>{{ cliente.identificacion }} </td>
-      <td>{{ cliente.nombreCompleto }}</td>
-      <td>{{ cliente.email  }}</td>
-      <td>{{ cliente.telefono  }}</td>
-    </tr>
-  </tbody>
-</table>`
+``<table class="table table-striped" *ngIf='clientes && clientes.length'>`
+  `<thead>`
+    `<tr>`
+      `<th scope="col">#</th>`
+      `<th scope="col">identificación</th>`
+      `<th scope="col">Nombre </th>`
+      `<th scope="col">Email</th>`
+      `<th scope="col">Teléfono</th>`
+    `</tr>`
+  `</thead>`
+  `<tbody>`
+    `<tr *ngFor="let cliente of filteredClients; index as i" (click)="seleccionar(cliente)">`
+      `<th scope="row">{{ i + 1 }}</th>`
+      `<td>{{ cliente.identificacion }} </td>`
+      `<td>{{ cliente.nombreCompleto }}</td>`
+      `<td>{{ cliente.email  }}</td>`
+      `<td>{{ cliente.telefono  }}</td>`
+    `</tr>`
+  `</tbody>`
+`</table>``
 Embedded via github-embed
 /////////////
 NgBootstrap + Modales + Eventos
